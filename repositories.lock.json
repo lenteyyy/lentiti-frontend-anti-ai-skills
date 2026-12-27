@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "repositories": [
+    {
+      "repository": "emilkowalski/sonner",
+      "url": "https://github.com/emilkowalski/sonner",
+      "revision": "0d32cb4cdab9bba16d373bd2b73450c1ae4a321b",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "An opinionated toast component for React.",
+      "homepage": "https://sonner.emilkowal.ski",
+      "id": "sonner",
+      "name": "Sonner",
+      "package": "sonner",
+      "stack": "React",
+      "mode": "npm",
+      "purpose": "轻量消息通知",
+      "integration": "挂载一个 Toaster。成功、失败、异步状态使用明确文案，重要错误提供可继续处理的入口。",
+      "sources": [
+        "components"
+      ],
+      "source_directory": "sonner",
+      "archive_sha256": "6539951a3c523513da3ea730c38bed5a67b01c72e2163e3ecac2240e2aa2f3a5",
+      "source_files": 33,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "package_files": [
+        "package.json"
+      ]
+    },
+    {
+      "repository": "dip/cmdk",
+      "url": "https://github.com/dip/cmdk",
+      "revision": "dd2250ed608443e8f32bafc5fa2d1d07a3746aa3",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "Fast, unstyled command menu React component.",
+      "homepage": "",
+      "id": "cmdk",
+      "name": "cmdk",
+      "package": "cmdk",
+      "stack": "React",
+      "mode": "npm",
+      "purpose": "命令搜索面板",
+      "integration": "处理搜索空态、快捷键、焦点进入与返回。区分页面导航和应用内命令。",
+      "sources": [
+        "components"
+      ],
+      "source_directory": "cmdk",
+      "archive_sha256": "a29e8bd4039c2945bd5056150d89008365a772d26d976c441b46b66d79a858c2",
+      "source_files": 75,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "package_files": [
+        "cmdk/package.json"
+      ]
+    },
+    {
+      "repository": "guilhermerodz/input-otp",
+      "url": "https://github.com/guilhermerodz/input-otp",
+      "revision": "cf81845e59ff43c5885c66b4755085a36f071cc1",
+      "default_branch": "master",
+      "license": "MIT",
+      "archived": false,
+      "description": "One time passcode Input. Accessible & unstyled.",
+      "homepage": "https://input-otp.rodz.dev",
+      "id": "input-otp",
+      "name": "Input OTP",
+      "package": "input-otp",
+      "stack": "React",
+      "mode": "npm",
+      "purpose": "一次性验证码输入",
+      "integration": "核对粘贴、自动填充、无障碍名称和重发流程，保留密码管理器兼容行为。",
+      "sources": [
+        "components"
+      ],
+      "source_directory": "input-otp",
+      "archive_sha256": "c525cef753896257671a8853520922e94f82dab90e79d5f9f50eae708bb1fd31",
+      "source_files": 375,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "packages/input-otp/package.json"
+      ]
+    },
+    {
+      "repository": "barvian/number-flow",
+      "url": "https://github.com/barvian/number-flow",
+      "revision": "41c1be83b2180b28a4e56c42a8fea37f4cdaad63",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "An animated number component for React, Vue, Svelte, and TS/JS.",
+      "homepage": "https://number-flow.barvian.me",
+      "id": "number-flow",
+      "name": "NumberFlow",
+      "package": "@number-flow/react",
+      "stack": "React、Vue、Svelte、原生 JS",
+      "mode": "npm",
+      "purpose": "数字变化过渡",
+      "integration": "依框架选择官方适配包。货币、正负号、位数和本地化分隔符要稳定，读屏输出实际数值。",
+      "sources": [
+        "components",
+        "motion"
+      ],
+      "source_directory": "number-flow",
+      "archive_sha256": "02e5bf8b4a7ca176b76bdc4c2488f13fd9f7af5ffc69b25e0a3b6c398fb3f699",
+      "source_files": 413,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "package_files": [
+        "packages/react/package.json"
+      ]
+    },
+    {
+      "repository": "davidjerleke/embla-carousel",
+      "url": "https://github.com/davidjerleke/embla-carousel",
+      "revision": "c543bb7d557d5b5ddc4d781e8d3f3d4785e602bd",
+      "default_branch": "master",
+      "license": "MIT",
+      "archived": false,
+      "description": "A lightweight carousel library with fluid motion and great swipe precision.",
+      "homepage": "https://www.embla-carousel.com",
+      "id": "embla-carousel",
+      "name": "Embla Carousel",
+      "package": "embla-carousel-react",
+      "stack": "React、Vue、Svelte、原生 JS",
+      "mode": "npm",
+      "purpose": "轮播与滑动",
+      "integration": "依框架选择适配包。验证首尾、拖动阈值、键盘控制，自动播放时提供暂停。",
+      "sources": [
+        "components"
+      ],
+      "source_directory": "embla-carousel",
+      "archive_sha256": "27e115f28cd3b803788d7b8253914d58e7404ef9f6aeee223090b063f1de76e2",
+      "source_files": 3678,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "packages/embla-carousel-react/package.json",
+        "website/vendor/embla-carousel-v8/embla-carousel-react/package.json",
+        "website/vendor/embla-carousel-v8/embla-carousel-react/esm/package.json",
+        "website/vendor/embla-carousel-v8/embla-carousel-react/cjs/package.json"
+      ]
+    },
+    {
+      "repository": "clauderic/dnd-kit",
+      "url": "https://github.com/clauderic/dnd-kit",
+      "revision": "5fb553acf8c1b76812db82f595290903ebd56508",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "The modern toolkit for building drag and drop interfaces",
+      "homepage": "http://dndkit.com",
+      "id": "dnd-kit",
+      "name": "dnd kit",
+      "package": "@dnd-kit/react",
+      "stack": "React、Vue、Svelte、Solid、原生 JS",
+      "mode": "npm",
+      "purpose": "拖拽与排序",
+      "integration": "当前主分支采用 @dnd-kit/react 和 @dnd-kit/dom 等分层包。已有项目若使用 @dnd-kit/core 和 @dnd-kit/sortable，按已装版本的文档维护，核对 API 后再迁移。",
+      "sources": [
+        "components"
+      ],
+      "source_directory": "dnd-kit",
+      "archive_sha256": "9513a5a9dfffce14beff680d6bc3cb0381fea92cfc469543d8791a3fad43fc51",
+      "source_files": 1060,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "packages/react/package.json"
+      ]
+    },
+    {
+      "repository": "gpbl/react-day-picker",
+      "url": "https://github.com/gpbl/react-day-picker",
+      "revision": "a555a010b250f1f72a669e2553a863755c1626f8",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "DayPicker is a customizable date picker component for React. Add date pickers, calendars, and date inputs to your web applications.",
+      "homepage": "https://daypicker.dev",
+      "id": "day-picker",
+      "name": "DayPicker",
+      "package": "react-day-picker",
+      "stack": "React",
+      "mode": "npm",
+      "purpose": "日历和日期选择",
+      "integration": "验证区域语言、键盘、禁用日期、范围选择、时区及样式入口。",
+      "sources": [
+        "components"
+      ],
+      "source_directory": "day-picker",
+      "archive_sha256": "7ad4ead66a5be2ac41d00edbbc08a7ec6102527712c3f086ce1b02d71f40b566",
+      "source_files": 1604,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "packages/react-day-picker/package.json"
+      ]
+    },
+    {
+      "repository": "react-dropzone/react-dropzone",
+      "url": "https://github.com/react-dropzone/react-dropzone",
+      "revision": "bbc17647f06d61102584530ba21f66bd29c6f0e0",
+      "default_branch": "master",
+      "license": "MIT",
+      "archived": false,
+      "description": "Simple HTML5 drag-drop zone with React.js.",
+      "homepage": "https://react-dropzone.js.org/",
+      "id": "react-dropzone",
+      "name": "React Dropzone",
+      "package": "react-dropzone",
+      "stack": "React",
+      "mode": "npm",
+      "purpose": "文件选择与拖入",
+      "integration": "该库管理文件选择与拖入事件。上传传输、进度、失败重试接入项目已有服务。保留点击选文件的入口。",
+      "sources": [
+        "components"
+      ],
+      "source_directory": "react-dropzone",
+      "archive_sha256": "61f72241a3fc3e612de2b2a21337a2ba4ee71d5e1f42ee5dd94020798513ac0c",
+      "source_files": 72,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "package.json"
+      ]
+    },
+    {
+      "repository": "TanStack/table",
+      "url": "https://github.com/TanStack/table",
+      "revision": "1c9b27536fba1a39c809392a47a0554dbcabbf9e",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table",
+      "homepage": "https://tanstack.com/table",
+      "id": "tanstack-table",
+      "name": "TanStack Table",
+      "package": "@tanstack/react-table",
+      "stack": "React、Vue、Svelte、Solid、原生 JS",
+      "mode": "npm",
+      "purpose": "高级数据表格",
+      "integration": "Headless 表格逻辑按框架选择包。区分客户端和服务端分页、排序、过滤，沿用现有表格视觉。",
+      "sources": [
+        "components"
+      ],
+      "source_directory": "tanstack-table",
+      "archive_sha256": "5921212842f8ae1c1f76c795411283fa7e85b571a49e10827c1487768a1a0a6e",
+      "source_files": 7937,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "packages/react-table/package.json"
+      ]
+    },
+    {
+      "repository": "floating-ui/floating-ui",
+      "url": "https://github.com/floating-ui/floating-ui",
+      "revision": "267c995f139f2beabf9d38a2e3c5fa2f02ddaddd",
+      "default_branch": "master",
+      "license": "MIT",
+      "archived": false,
+      "description": "A JavaScript library to position floating elements and create interactions for them.",
+      "homepage": "https://floating-ui.com",
+      "id": "floating-ui",
+      "name": "Floating UI",
+      "package": "@floating-ui/react",
+      "stack": "React、Vue、原生 JS",
+      "mode": "npm",
+      "purpose": "浮层定位与交互",
+      "integration": "依框架选择 @floating-ui/react、@floating-ui/vue 或 @floating-ui/dom。定位与焦点、Escape、触屏关闭分别验证。",
+      "sources": [
+        "components"
+      ],
+      "source_directory": "floating-ui",
+      "archive_sha256": "9c518dc8c280111e433358523da063759fc2d8dfe7bf00485d9cb71c8956b3bf",
+      "source_files": 1707,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "packages/react/package.json"
+      ]
+    },
+    {
+      "repository": "ddoemonn/interior",
+      "url": "https://github.com/ddoemonn/interior",
+      "revision": "a353ed1cf512c928e5c6fa724b3a0d42e5c332b0",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "micro-interactions for react, built for the half-second after a click",
+      "homepage": "https://interior.dev",
+      "id": "interior",
+      "name": "interior",
+      "package": "",
+      "stack": "React、Motion",
+      "mode": "copy",
+      "purpose": "点击后的微交互",
+      "integration": "官方采用 components/interior 内单文件复制。先看 DESIGN.md 和组件依赖，复用 headless hook。可按需接入官方文档列出的 MCP。",
+      "sources": [
+        "motion"
+      ],
+      "source_directory": "interior",
+      "archive_sha256": "c1bf097b410cfd133379ee53462c9c3ff63c5608e897fa325a8606558409a5ab",
+      "source_files": 208,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": []
+    },
+    {
+      "repository": "thedevelobear/react-rewards",
+      "url": "https://github.com/thedevelobear/react-rewards",
+      "revision": "94708703d165dacae519f3cfa418e6367006b09c",
+      "default_branch": "master",
+      "license": "MIT",
+      "archived": false,
+      "description": "A package containing micro-interactions you can use to reward your users for little things and make them smile!",
+      "homepage": "https://thedevelobear.github.io/react-rewards/",
+      "id": "react-rewards",
+      "name": "React Rewards",
+      "package": "react-rewards",
+      "stack": "React",
+      "mode": "npm",
+      "purpose": "完成动作的奖励反馈",
+      "integration": "仅在有意义的完成节点触发一次，提供减少动态效果的静态完成反馈，避免遮挡操作。",
+      "sources": [
+        "motion"
+      ],
+      "source_directory": "react-rewards",
+      "archive_sha256": "a97f8dd3c58deeabba1480dee7f5b17691c89b48c0bf3d417cdfc85258896f9c",
+      "source_files": 367,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "package.json"
+      ]
+    },
+    {
+      "repository": "tobiasahlin/SpinKit",
+      "url": "https://github.com/tobiasahlin/SpinKit",
+      "revision": "742a71277c49b69053b5beb9fad80d720840a2ab",
+      "default_branch": "master",
+      "license": "MIT",
+      "archived": false,
+      "description": "A collection of loading indicators animated with CSS",
+      "homepage": "http://tobiasahlin.com/spinkit/",
+      "id": "spinkit",
+      "name": "SpinKit",
+      "package": "spinkit",
+      "stack": "CSS、HTML",
+      "mode": "npm",
+      "purpose": "加载指示器",
+      "integration": "可安装包或按需提取 CSS。固定容器尺寸，添加加载语义并处理减少动态效果。",
+      "sources": [
+        "motion"
+      ],
+      "source_directory": "spinkit",
+      "archive_sha256": "a2e8cb8da0d4ff668d344974947047158072a0d1c202beec50cdd5fb3c58a021",
+      "source_files": 9,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "package.json"
+      ]
+    },
+    {
+      "repository": "pqoqubbw/icons",
+      "url": "https://github.com/pqoqubbw/icons",
+      "revision": "c7324af9a2c391b3f9e99694ba6e2b9650603e44",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "beautifully crafted animated icons",
+      "homepage": "https://lucide-animated.com",
+      "id": "lucide-animated",
+      "name": "lucide-animated",
+      "package": "",
+      "stack": "React、Motion",
+      "mode": "copy",
+      "purpose": "动态图标",
+      "integration": "按官方文档选择单个图标，沿用线宽和尺寸。README 对教程及演示的再分发有限制，复用时核对具体文件许可。",
+      "sources": [
+        "motion"
+      ],
+      "source_directory": "lucide-animated",
+      "archive_sha256": "0288fcd0a44f22a85ad617273d32af08c478b8a40f1e6e7c5a0da05365523f4c",
+      "source_files": 1026,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": []
+    },
+    {
+      "repository": "basmilius/meteocons",
+      "url": "https://github.com/basmilius/meteocons",
+      "revision": "70dfb1d6e30dc9e791cfb0e4c5b5e5e60e972aa0",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "Beautiful, hand-crafted animated weather icons that feel alive.",
+      "homepage": "https://meteocons.com",
+      "id": "meteocons",
+      "name": "Meteocons",
+      "package": "@meteocons/svg",
+      "stack": "SVG、Lottie",
+      "mode": "npm",
+      "purpose": "天气图标",
+      "integration": "按当前仓库选择 @meteocons/svg、@meteocons/svg-static 或 @meteocons/lottie。核对打包器资源 URL 与静态降级。",
+      "sources": [
+        "motion"
+      ],
+      "source_directory": "meteocons",
+      "archive_sha256": "f7f724d81bab63424cc0a9d3f98f965c4a4e7134c4831e29aebbc9cf02478be0",
+      "source_files": 196,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "packages/svg/package.json"
+      ]
+    },
+    {
+      "repository": "webkul/micron",
+      "url": "https://github.com/webkul/micron",
+      "revision": "c46d1bd8f0cadddc635692bd61a1a0b2effaf987",
+      "default_branch": "master",
+      "license": "MIT",
+      "archived": false,
+      "description": "a [μ] microInteraction library built with CSS Animations and controlled by JavaScript Power",
+      "homepage": "https://webkul.github.io/micron/",
+      "id": "micron",
+      "name": "Micron",
+      "package": "webkul-micron",
+      "stack": "CSS、JavaScript",
+      "mode": "npm",
+      "purpose": "DOM 微交互",
+      "integration": "同时核对样式和脚本入口，按需加载。项目较早，先验证现代构建兼容性及减少动态效果。",
+      "sources": [
+        "motion"
+      ],
+      "source_directory": "micron",
+      "archive_sha256": "f0f9f378aedec10608a8c8fa3db21553ec415b498bff6f9eb5327b33c0b8fdde",
+      "source_files": 79,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "package.json"
+      ]
+    },
+    {
+      "repository": "magicuidesign/magicui",
+      "url": "https://github.com/magicuidesign/magicui",
+      "revision": "e1d111a58d13ec15f094c734f0d8367e8e7ff9d3",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
+      "homepage": "https://magicui.design",
+      "id": "magicui",
+      "name": "Magic UI",
+      "package": "",
+      "stack": "React、Tailwind CSS、Motion",
+      "mode": "registry",
+      "purpose": "动效组件",
+      "integration": "先读仓库 skills/magic-ui/SKILL.md 或官方组件文档，再通过注册表选择确实需要的组件，核对依赖和许可证。",
+      "sources": [
+        "motion"
+      ],
+      "source_directory": "magicui",
+      "archive_sha256": "e7c8ce2643ab5a7ca6c4abaa8191e688061c1d93e6bbac891048cc6cd17c2ed4",
+      "source_files": 1086,
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "package_files": []
+    },
+    {
+      "repository": "educlopez/smoothui",
+      "url": "https://github.com/educlopez/smoothui",
+      "revision": "e48999c62dca1dce4d41da4a8e0b5bde99a6c267",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "SmoothUI is a collection of beautifully designed components with smooth animations built with React, Tailwind CSS, Shadcn/ui and Motion",
+      "homepage": "https://smoothui.dev",
+      "id": "smoothui",
+      "name": "SmoothUI",
+      "package": "",
+      "stack": "React、Tailwind CSS、Motion、shadcn",
+      "mode": "registry",
+      "purpose": "带状态过渡的组件",
+      "integration": "使用官方 @smoothui 注册表或读取源码后手动集成所需组件。核对别名、依赖、受控状态和 CSS。",
+      "sources": [
+        "motion"
+      ],
+      "source_directory": "smoothui",
+      "archive_sha256": "93f9a7fb96d5102bfaab9465ea5ef64f9dd5fea90610fb0a2880162856ddc037",
+      "source_files": 5778,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": []
+    },
+    {
+      "repository": "romboHQ/tailwindcss-motion",
+      "url": "https://github.com/romboHQ/tailwindcss-motion",
+      "revision": "da5ffc26d3243ddc20ed6792ec7e0c3e7ecc7d3a",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "description": "tailwindcss-motion is a Tailwind CSS Plugin made at RomboHQ. It’s a simple, yet powerful, animation library with a simple syntax.",
+      "homepage": "https://rombo.co/tailwind/",
+      "id": "tailwindcss-motion",
+      "name": "tailwindcss-motion",
+      "package": "tailwindcss-motion",
+      "stack": "Tailwind CSS",
+      "mode": "npm-dev",
+      "purpose": "工具类动画",
+      "integration": "先核对项目 Tailwind 主版本和插件入口，再使用有限的动效类，验证减少动态效果和构建产物。",
+      "sources": [
+        "motion"
+      ],
+      "source_directory": "tailwindcss-motion",
+      "archive_sha256": "ec7c5715062571e9e56e8bfb40f7b51d06669aece21c1da786fd6230063c4e58",
+      "source_files": 28,
+      "license_files": [
+        "LICENSE"
+      ],
+      "package_files": [
+        "package.json"
+      ]
+    }
+  ]
+}

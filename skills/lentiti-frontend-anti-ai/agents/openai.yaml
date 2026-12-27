@@ -1,0 +1,4 @@
+interface:
+  display_name: "冷踢踢独家前端去AISkills"
+  short_description: "先巡检现有界面，再按实际问题复用成熟组件、优化交互并验证"
+  default_prompt: "使用 $lentiti-frontend-anti-ai 检查当前界面，修复有证据的问题并验证关键流程。"
